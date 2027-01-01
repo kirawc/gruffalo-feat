@@ -7,15 +7,6 @@ from funcs.basic_vis import extract_video_features
 from funcs.basic_aud import extract_audio_rms
 from funcs.align_to_tr import align_to_tr
 
-# NOTE: clutter extraction is intentionally NOT imported/run here.
-# calc_clutter() needs the visual_clutter package, which lives in
-# clutter_env — a different conda env than this script needs (denv,
-# for cv2 + librosa). Run funcs/clutter.py once, standalone, in
-# clutter_env to produce clutter_feat.csv; this script will pick it
-# up automatically if it's already there, and skip it (with a
-# warning) if not. That avoids needing one env with every package
-# installed together.
-
 box_dir = Path(
     "/Users/Kira/Library/CloudStorage/Box-Box/Kira_shared/projects/gruffalo_timefc"
 )
